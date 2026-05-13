@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "../LAB01"
+		},
+		{
+			"path": "../LAB02"
+		},
+		{
+			"path": "../LAB03"
+		},
+		{
+			"path": "../LAB4"
+		},
+		{
+			"path": "../LAB5"
+		},
+		{
+			"path": "../Assignment"
+		},
+		{
+			"path": "../Assignment2"
+		},
+		{
+			"path": "../New"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.debug.settings.onBuildFailureProceed": true
+	}
+}
